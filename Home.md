@@ -95,3 +95,6 @@ export STANFORD_MODELS=$STANFORDTOOLSDIR/stanford-ner-2015-12-09/classifiers:$ST
 
 http://kbreasoning.blogspot.com/2017/12/setting-up-local-dbpediawikidata-with.html
 
+8. Setting up Clingo5
+
+
