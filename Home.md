@@ -96,5 +96,11 @@ export STANFORD_MODELS=$STANFORDTOOLSDIR/stanford-ner-2015-12-09/classifiers:$ST
 http://kbreasoning.blogspot.com/2017/12/setting-up-local-dbpediawikidata-with.html
 
 8. Setting up Clingo5
+place requirements/clingo5 to clingo location(/usr/local/bin)
+place requirements/libclingo.so.1 to /usr/lib
+sudo apt-get install liblua5.1-0
+sudo apt-get install libstdc++6
+Troubleshooting
+https://askubuntu.com/questions/575505/glibcxx-3-4-20-not-found-how-to-fix-this-error
 
 
